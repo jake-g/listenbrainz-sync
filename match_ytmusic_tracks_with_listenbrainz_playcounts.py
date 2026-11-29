@@ -31,7 +31,7 @@ except ImportError:
 logger = logging.getLogger(__name__)
 
 RUN_INTERVAL_DAYS = 90
-JOB_NAME = 'ytmusic_lastfm_match'
+JOB_NAME = 'ytmusic_listenbrainz_match'
 DATE = time.strftime('%m-%d-%Y')
 
 PLAYCOUNTS_TSV = os.path.join(OUTPUT_DIR, 'tsvs', 'listenbrainz_playcounts.tsv')
