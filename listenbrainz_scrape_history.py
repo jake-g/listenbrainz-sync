@@ -228,7 +228,10 @@ def _fetch_listens_page(
 def _build_session(token: str = '') -> requests.Session:
   """Creates a configured `requests.Session` with optional bearer token."""
   session = requests.Session()
-  session.headers.update({'Accept': 'application/json'})
+  session.headers.update({
+      'Accept': 'application/json',
+      'User-Agent': 'music-library-sync/1.0',
+  })
   if token:
     session.headers.update({'Authorization': f'Token {token}'})
   return session
